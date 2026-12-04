@@ -1,0 +1,7 @@
+{
+  "_petunjuk": {
+    "cara_pakai": "Salin ke excluded_domains.json lalu isi daftarnya. Berkas sampel ini tidak dibaca saat runtime.",
+    "unprocessing_domains": "Daftar domain pihak ketiga, huruf kecil, tanpa skema/path, mis. \"google-analytics.com\", \"googleapis.com\", \"gstatic.com\". Temuan DAST yang URL/komponennya memuat teks domain ini (pencocokan substring) diberi skor 0.0 (NONE)."
+  },
+  "unprocessing_domains": []
+}

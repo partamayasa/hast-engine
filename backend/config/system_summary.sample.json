@@ -1,0 +1,20 @@
+{
+  "_petunjuk": {
+    "cara_pakai": "Salin ke system_summary.json. Isinya ditulis ulang otomatis oleh pipeline pelatihan (ai_model/training/pipeline_engine.py) dan disajikan di GET /system_summary.json; tidak perlu diisi manual.",
+    "api_title, api_description, app_version": "Diambil dari app_config.json.",
+    "active_model, escalation_rate": "Diambil dari ai_config.json.",
+    "variety_cwe": "Jumlah baris tabel lookup CWE (cwe_cvss4_lookup_table.csv).",
+    "number_cvss4_records": "Jumlah baris dataset CVSS v4.0 (cve_cvss4_dataset.csv).",
+    "dataset_timestamp": "Tanggal dataset NVD, YYYY-MM-DD.",
+    "last_updated": "Tanggal ringkasan dibuat, YYYY-MM-DD."
+  },
+  "api_title": "",
+  "api_description": "",
+  "app_version": "",
+  "active_model": "",
+  "escalation_rate": null,
+  "variety_cwe": null,
+  "number_cvss4_records": null,
+  "dataset_timestamp": "",
+  "last_updated": ""
+}

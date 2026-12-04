@@ -1,0 +1,37 @@
+{
+  "_petunjuk": {
+    "cara_pakai": "Salin ke ai_config.json. Nilai di bawah adalah konfigurasi penelitian, sama dengan yang dipakai saat artefak model (model_random_forest.pkl dan tfidf_vectorizer.pkl) dilatih dan saat baseline uji regresi dibuat. Berkas sampel ini tidak dibaca saat runtime.",
+    "active_model": "Nama model aktif yang dipakai backend: \"Random Forest\", \"LightGBM\", atau \"XGBoost\".",
+    "escalation_rate": "Bilangan 0–1. Laju eskalasi skor untuk temuan yang terverifikasi hybrid (SAST+DAST); penelitian memakai 0.10. Bila kosong/tidak valid, backend memakai 0.15 dan uji regresi emas akan gagal.",
+    "preprocessing.comparison_scheme": "\"k-fold\" (validasi silang 5 lipatan) atau \"split\" (train-test 80:20).",
+    "preprocessing.max_features": "Bilangan bulat. Jumlah fitur maksimum TF-IDF, mis. 5000.",
+    "model_hyperparameters.lightgbm": "objective (mis. \"regression\"), learning_rate (desimal), n_estimators (bulat).",
+    "model_hyperparameters.random_forest": "criterion (mis. \"squared_error\"), n_estimators (bulat), max_depth (bulat atau null = tanpa batas).",
+    "model_hyperparameters.xgboost": "objective (mis. \"reg:squarederror\"), learning_rate (desimal), n_estimators (bulat), eval_metric (mis. \"rmse\").",
+    "catatan": "Nilai harus sama dengan saat model artefak dilatih; mengubahnya tanpa melatih ulang membuat konfigurasi tidak sesuai dengan model."
+  },
+  "active_model": "Random Forest",
+  "escalation_rate": 0.10,
+  "preprocessing": {
+    "comparison_scheme": "k-fold",
+    "max_features": 5000
+  },
+  "model_hyperparameters": {
+    "lightgbm": {
+      "objective": "regression",
+      "learning_rate": 0.05,
+      "n_estimators": 100
+    },
+    "random_forest": {
+      "criterion": "squared_error",
+      "n_estimators": 100,
+      "max_depth": 25
+    },
+    "xgboost": {
+      "objective": "reg:squarederror",
+      "learning_rate": 0.05,
+      "n_estimators": 100,
+      "eval_metric": "rmse"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_petunjuk": {
+    "cara_pakai": "Salin ke app_config.json lalu isi nilainya. Berkas sampel ini tidak dibaca saat runtime.",
+    "api_title": "Judul aplikasi yang tampil di antarmuka.",
+    "api_description": "Deskripsi singkat aplikasi (subjudul).",
+    "app_version": "Versi aplikasi, mis. \"1.0.0\".",
+    "active_model": "Nama model yang ditampilkan; samakan dengan active_model di ai_config.json.",
+    "dataset_timestamp": "Tanggal dataset NVD, format YYYY-MM-DD. Diperbarui otomatis oleh pipeline pelatihan."
+  },
+  "api_title": "",
+  "api_description": "",
+  "app_version": "",
+  "active_model": "",
+  "dataset_timestamp": ""
+}
